@@ -55,4 +55,56 @@ Error Response:
 }
 ```
 
+***
+
+**GET /crime_scr/<city_code>**
+
+_Fetch a city's crime score_
+
+Example: `/crime_scr/St_Louis`
+
+Success Response:
+
+```json
+{
+  "msg": "crime score",
+  "score": 4,
+}
+```
+
+Error Response:
+
+```json
+{
+  "msg": "missing city",
+  "score": null,
+}
+```
+
+***
+
+**GET /air_qual_scr/<city_code>**
+
+_Fetch a city's air quality score_
+
+Example: `/crime_scr/San_Francisco`
+
+Success Response:
+
+```json
+{
+  "msg": "air quality score",
+  "score": 5,
+}
+```
+
+Error Response:
+
+```json
+{
+  "msg": "missing city",
+  "score": null,
+}
+```
+
 
