@@ -1,5 +1,12 @@
 Listed below are the high priority DS API routes with details on success and error response documents
 
+**Assumptions**
+
+* City codes should be the proper city name (e.g. `New York`) but with these adjustments"
+  * replace whitespace with an underscore (`_`)
+  * remove characters that are not alphabetic or underscore characters (e.g. remove periods `.`)
+* Score values range from `1` (worst score) to `5` (best score).  For example, a crime score of `5` means the best or least reported crime for that city
+
 ***
 
 **GET /rent_avg/<city_code>**
