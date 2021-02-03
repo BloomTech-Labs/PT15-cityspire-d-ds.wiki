@@ -95,7 +95,7 @@ Error Response:
 
 _Fetch a city's air quality score_
 
-Example: `/crime_scr/San_Francisco`
+Example: `/air_qual_scr/San_Francisco`
 
 Success Response:
 
@@ -121,7 +121,7 @@ Error Response:
 
 _Fetch a city's overall quality of life score_
 
-Example: `/crime_scr/Seattle`
+Example: `/city_scr/Seattle`
 
 Success Response:
 
