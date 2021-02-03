@@ -10,6 +10,46 @@ Listed below are the high priority DS API routes with details on success and err
 
 ***
 
+**GET /cities**
+
+_Fetch a JSON array of officially supported cities.  Currently numbers 100 cities but could increase as we develop the project_
+
+Example: `/cities`
+
+Success Response:
+
+```json
+[
+  {
+    "city": "New York City",
+    "city_code": "New_York_City",
+    "id": "1",
+    "state": "NY"
+  },
+  {
+    "city": "Los Angeles",
+    "city_code": "Los_Angeles",
+    "id": "2",
+    "state": "CA"
+  },
+  {
+    "city": "Chicago",
+    "city_code": "Chicago",
+    "id": "3",
+    "state": "IL"
+  },
+  {
+    "city": "Houston",
+    "city_code": "Houston",
+    "id": "4",
+    "state": "TX"
+  },
+  ...
+]
+```
+
+***
+
 **GET /rent_avg/<city_code>**
 
 _Fetch a city's average monthly rent_
