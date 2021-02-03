@@ -29,4 +29,30 @@ Error Response:
 ```
 ***
 
+**GET /walk_scr/<city_code>**
+
+_Fetch a city's walk score_
+
+Example: `/walk_scr/Chicago`
+
+Success Response:
+
+```json
+{
+  "msg": "city walk score",
+  "score": 4,
+  "raw_score": 75
+}
+```
+
+Error Response:
+
+```json
+{
+  "msg": "missing city",
+  "score": null,
+  "raw_score": null
+}
+```
+
 
