@@ -114,4 +114,32 @@ Error Response:
 }
 ```
 
+***
+
+**GET /city_scr/<city_code>**
+
+_Fetch a city's overall quality of life score_
+
+Example: `/crime_scr/Seattle`
+
+Success Response:
+
+```json
+{
+  "msg": "overall quality of life score",
+  "score": 4,
+}
+```
+
+Error Response:
+
+```json
+{
+  "msg": "missing city",
+  "score": null,
+}
+```
+
+
+
 
