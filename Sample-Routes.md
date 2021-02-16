@@ -159,9 +159,18 @@ Error Response:
 
 **GET /city_scr/<city_code>**
 
+Query String Parameters
+
+NOTE: all scores should sum up to 10
+
+* crime: number 0-10
+* walk:  number 0-10
+* air:   number 0-10
+* rent:  number 0-10
+
 _Fetch a city's overall quality of life score_
 
-Example: `/city_scr/Seattle`
+Example: `/city_scr/Seattle?crime=4&rent=3&walk=2&air=1`
 
 Success Response:
 
